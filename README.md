@@ -45,7 +45,7 @@
 ## Структура репозитория
 
 ```
-askona-plan-vs-fact/
+interactive-dashboard-pbi-askona/
 ├── README.md
 └── Askona_planvsfact.pdf          PDF отчёта
 ```
